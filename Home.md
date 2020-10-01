@@ -1,6 +1,6 @@
 # Overview
 
-Weather app is a simple **Responsive ** and **PWA compliant** *SPA* web application designed from ground up meant to show my front-end skills to the world.
+Weather app is a simple **Responsive** and **PWA compliant** **SPA** web application designed from ground up meant to show my front-end skills to the world.
 
 # Technologies used
 1. Vue JS, UI framework for javascript.
@@ -41,7 +41,7 @@ The image bellow shows how the application can be downloaded to your computer wh
 
 # Conclusion
 Developing this application has been fun, despite the limited time that I had but I've managed to implement current technologies and good practices that are valued by developers across the world and big tach companies like google among many others.
-I want to also take this opportunity to thank you for giving me this opportunity to showcase my work, this is just a fraction of what I'm capable of I hope you are impressed. Thank you!.
+I want to also take this opportunity to thank you for giving me this opportunity to showcase my work, this is just but a tip of the iceberg of what I'm capable of I hope you are impressed. Thank you!.
 
 
 
