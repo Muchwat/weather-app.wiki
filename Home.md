@@ -1,0 +1,34 @@
+# Overview
+
+Weather app is a simple **Responsive **and **PWA compliant** SPA web application designed from ground up meant to show my front-end skills to the world.
+
+# Technologies used
+1. Vue JS, UI framework for javascript.
+2. Nuxt js, Serverside rendering framework for Vue js.
+3. Jest, a javascript unit testing framework.
+4. HTML 5 & CSS 3.
+5. Netlify hosting service that allows continuous integration and deployment.
+
+# How it works
+The application is meant to enable one to view a city's current weather information for that reason the app has a **Search input box** where you can enter a city's name and click **Enter** to enable the application to do a search after a fraction of a second depending on your network speed, you'll be able to view weather information of the city your entered in the search bar. The information will be displayed just bellow the search bar and on a map displaying the location of the city you entered.
+The application has a Navigation bar that hosts a couple of buttons which includes **language button** for switching language, **Celsius an Fahrenheit buttons** for changing temperature units to Celsius and Fahrenheit respectively, the navbar also hosts a **forecast button** for displaying temperature daily forecast on a line chart and a **google map button** for displaying city location on a map.
+# Layout for laptops and desktop ![layout image](https://github.com/Muchwat/weather-app/blob/master/assets/laptop.png)
+Labels are as follows
+1. Search input box
+2. Weather information display panel
+3. Navigation bar control buttons that hosts 
+   a. Language button.
+   b. Celsius button.
+   c. Fahrenheit button.
+   d. Forecast button(Line chart).
+   e. Google maps button.
+4. Google maps and line chart display panel.
+
+# Layout for Mobile phones https://github.com/Muchwat/weather-app/blob/master/assets/mobile.png
+Layout for mobile phones is pretty much the same as Weather information display panel with addition of Celsius button and Fahrenheit button and a disclaimer information that shows you that more features and better experience is on desktop and laptop. This is mainly due to the minimum time that I had to make a nice and working application so y main focus was for bigger screens, I'm totally capable of developing a full fledged responsive application.
+
+
+
+
+
+
