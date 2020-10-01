@@ -9,7 +9,7 @@ Weather app is a simple **Responsive** and **PWA compliant** **SPA** web applica
 4. HTML 5 & CSS 3.
 5. Netlify hosting service that allows continuous integration and deployment.
 
-# ![https://github.com/Muchwat/weather-app](Project source code)
+# Project source code [https://github.com/Muchwat/weather-app](Project source code)
 
 # How it works
 The application is meant to enable one to view a city's current weather information for that reason the app has a **Search input box** where you can enter a city's name and click **Enter** to enable the application to do a search after a fraction of a second depending on your network speed, you'll be able to view weather information of the city your entered in the search bar. The information will be displayed just bellow the search bar and on a map displaying the location of the city you entered.
