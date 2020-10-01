@@ -27,6 +27,13 @@ Labels are as follows
 # Layout for Mobile phones ![layout image](https://github.com/Muchwat/weather-app/blob/master/assets/mobile.png)
 Layout for mobile phones is pretty much the same as Weather information display panel with addition of Celsius button and Fahrenheit button and a disclaimer information that shows you that more features and better experience is on desktop and laptop. This is mainly due to the minimum time that I had to make a nice and working application so y main focus was for bigger screens, I'm totally capable of developing a full fledged responsive application.
 
+# Additional features
+The application is **Optimized for Search Engines** and apart from that the application is a progressive web app which means it can be downloaded and cached properly for an improved and better accessibility.
+The image bellow shows how the application can be downloaded to your computer which allows for access without internet connection[https://github.com/Muchwat/weather-app/blob/master/assets/pwa.png](pwa image)
+
+# Conclusion
+Developing this application has been fun, despite the limited time that I had but I've managed to implement current technologies and good practices that are valued by developers across the world and big tach companies like google among many others.
+I want to also take this opportunity to thank you for giving me this opportunity to showcase my work, this is just a fraction of what I'm capable of I hope you are impressed. Thank you!.
 
 
 
