@@ -1,6 +1,6 @@
 # Overview
 
-Weather app is a simple **Responsive **and **PWA compliant** SPA web application designed from ground up meant to show my front-end skills to the world.
+Weather app is a simple **Responsive ** and **PWA compliant** *SPA* web application designed from ground up meant to show my front-end skills to the world.
 
 # Technologies used
 1. Vue JS, UI framework for javascript.
@@ -24,7 +24,7 @@ Labels are as follows
    e. Google maps button.
 4. Google maps and line chart display panel.
 
-# Layout for Mobile phones https://github.com/Muchwat/weather-app/blob/master/assets/mobile.png
+# Layout for Mobile phones ![layout image](https://github.com/Muchwat/weather-app/blob/master/assets/mobile.png)
 Layout for mobile phones is pretty much the same as Weather information display panel with addition of Celsius button and Fahrenheit button and a disclaimer information that shows you that more features and better experience is on desktop and laptop. This is mainly due to the minimum time that I had to make a nice and working application so y main focus was for bigger screens, I'm totally capable of developing a full fledged responsive application.
 
 
