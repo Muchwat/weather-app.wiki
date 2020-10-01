@@ -13,7 +13,7 @@ Weather app is a simple **Responsive** and **PWA compliant** **SPA** web applica
 
 # How it works
 The application is meant to enable one to view a city's current weather information for that reason the app has a **Search input box** where you can enter a city's name and click **Enter** to enable the application to do a search after a fraction of a second depending on your network speed, you'll be able to view weather information of the city your entered in the search bar. The information will be displayed just bellow the search bar and on a map displaying the location of the city you entered.
-The application has a Navigation bar that hosts a couple of buttons which includes **language button** for switching language, **Celsius an Fahrenheit buttons** for changing temperature units to Celsius and Fahrenheit respectively, the navbar also hosts a **forecast button** for displaying temperature daily forecast on a line chart and a **google map button** for displaying city location on a map.
+The application has a Navigation bar that hosts a couple of buttons which includes **language button** for switching language, **Celsius and Fahrenheit buttons** for changing temperature units to Celsius and Fahrenheit respectively, the navbar also hosts a **forecast button** for displaying temperature daily forecast on a line chart and a **google map button** for displaying city location on a map.
 # Layout for laptops and desktop 
 
 ![layout image](https://github.com/Muchwat/weather-app/blob/master/assets/laptop.png)
