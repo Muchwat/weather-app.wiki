@@ -37,7 +37,7 @@ Layout for mobile phones is pretty much the same as Weather information display 
 The application is **Optimized for Search Engines** and apart from that the application is a progressive web app which means it can be downloaded and cached properly for an improved and better accessibility.
 The image bellow shows how the application can be downloaded to your computer which allows for access without internet connection
 
-![https://github.com/Muchwat/weather-app/blob/master/assets/pwa.png](pwa image)
+![pwa image](https://github.com/Muchwat/weather-app/blob/master/assets/pwa.png)
 
 # Conclusion
 Developing this application has been fun, despite the limited time that I had but I've managed to implement current technologies and good practices that are valued by developers across the world and big tach companies like google among many others.
